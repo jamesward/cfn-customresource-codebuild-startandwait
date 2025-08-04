@@ -1,0 +1,5 @@
+[project]
+name = "cfn-customresource-codebuild-startandwait"
+version = "0.0.1"
+requires-python = ">=3.13"
+dependencies = ["boto3", "cfnresponse", "awslambdaric"]
